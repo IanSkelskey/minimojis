@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="banner.gif" alt="Minimojis — 50 pixel art emojis, 16×16, by Ian Skelskey">
+  <img src="banner.gif" alt="Minimojis — 83 pixel art emojis, 16×16, by Ian Skelskey">
 </p>
 
 # Minimojis — Free Samples
 
-Eight free emojis from **[Minimojis](https://ianskelskey.itch.io/minimojis)**, a pack of 50
+Eight free emojis from **[Minimojis](https://ianskelskey.itch.io/minimojis)**, a pack of 83
 pixel-art emoticons drawn on a 16×16 canvas. They're hosted here so you can drop them straight
 into GitHub comments, issues, pull requests and READMEs, and into comments on itch.io. Please
 do — I'd love to see them turn up on other people's pages.
@@ -69,10 +69,10 @@ comes pre-scaled, nearest-neighbor, in three sizes:
 
 Showing each file at exactly half its size keeps it crisp on both standard and high-DPI screens.
 
-## Want all 50?
+## Want all 83?
 
-The full pack has 42 more, including the happy ones, the deadpan ones, a few homages, a
-Halloween set and some symbols, plus a spritesheet and enlarged copies up to 128×128.
+The full pack has 75 more, including the happy ones, the deadpan ones, a few homages, a
+Halloween set, food, hearts and symbols, plus a spritesheet and enlarged copies up to 128×128.
 
 **[Get Minimojis on itch.io →](https://ianskelskey.itch.io/minimojis)**
 
